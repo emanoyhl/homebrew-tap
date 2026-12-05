@@ -7,7 +7,7 @@ cask "workspacezero" do
   desc "Native macOS spatial terminal aggregator with isolated histories and auto-tiling"
   homepage "https://workspacezero.app/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "WorkspaceZero.app"
 
