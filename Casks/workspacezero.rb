@@ -1,0 +1,19 @@
+cask "workspacezero" do
+  version "1.0.0"
+  sha256 "7a74cb886ece7c74364705ba4d471e2e7de2de326fa59578ff3c6f083bf178ce"
+
+  url "https://workspacezero.app/WorkspaceZero_v#{version}.dmg"
+  name "WorkspaceZero"
+  desc "Native macOS spatial terminal aggregator with isolated histories and auto-tiling"
+  homepage "https://workspacezero.app/"
+
+  depends_on macos: ">= :sonoma"
+
+  app "WorkspaceZero.app"
+
+  zap trash: [
+    "~/Library/Application Support/WorkspaceZero",
+    "~/Library/Preferences/net.emanoyhl.WorkspaceZero.plist",
+    "~/.workspacezero",
+  ]
+end
